@@ -1,12 +1,11 @@
-import TodoList from "./Components/modules/todo/ToboList";
-
+import MainLayout from "./Components/Layout/MainLayout";
 
 
 const App = () => {
 
   return (
     <>
-      <TodoList />
+      <MainLayout />
     </>
   )
 }
